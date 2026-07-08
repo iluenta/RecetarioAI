@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RecetarioAI</title>
+  <link rel="stylesheet" href="src/css/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <span class="logo">🍳 RecetarioAI</span>
+      <nav class="nav">
+        <a href="#recetas">Recetas</a>
+        <a href="#acerca">Acerca</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Tu recetario con IA</h1>
+      <p>Descubre, guarda y comparte recetas. Empieza a construir tu app aquí.</p>
+      <input
+        id="buscador"
+        class="buscador"
+        type="search"
+        placeholder="Buscar receta por nombre o ingrediente..."
+        aria-label="Buscar receta"
+      />
+    </section>
+
+    <section id="recetas" class="recetas">
+      <h2>Recetas</h2>
+      <div id="lista-recetas" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>RecetarioAI · Proyecto base</p>
+    </div>
+  </footer>
+
+  <script src="src/js/recetas.js"></script>
+  <script src="src/js/app.js"></script>
+</body>
+</html>
